@@ -14,6 +14,6 @@ swapon --show
 **Python**
 1. Installing pip for specific python version  
 ```
-curl https://bootstrap.pypa.io/get-pip.py -o ~/get-pip.py  
+curl https://bootstrap.pypa.io/pip/3.7/get-pip.py -o ~/get-pip.py  
 python3 ~/get-pip.py  
 ```
