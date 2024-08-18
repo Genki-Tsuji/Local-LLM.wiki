@@ -12,8 +12,15 @@ swapon --show
 ```
 
 **Python**
-1. Installing pip for specific python version  
+1. Update python version to 3.11    
 ```
-curl https://bootstrap.pypa.io/pip/3.7/get-pip.py -o ~/get-pip.py  
+sudo dnf update  
+python3 ~/get-pip.py  
+sudo dnf install python3.11.x86_64  
+```
+
+2. Installing pip for specific python version  
+```
+curl https://bootstrap.pypa.io/get-pip.py -o ~/get-pip.py  
 python3 ~/get-pip.py  
 ```
