@@ -15,12 +15,11 @@ swapon --show
 1. Update python version to 3.11    
 ```
 sudo dnf update  
-python3 ~/get-pip.py  
 sudo dnf install python3.11.x86_64  
 ```
 
 2. Installing pip for specific python version  
 ```
 curl https://bootstrap.pypa.io/get-pip.py -o ~/get-pip.py  
-python3 ~/get-pip.py  
+python3.11 ~/get-pip.py  
 ```
